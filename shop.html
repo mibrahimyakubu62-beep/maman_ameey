@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Shop - MAMAN AMMEEY BUSINESS</title>
+</head>
+
+<body>
+    <header>
+        <h1>MAMAN AMMEEY BUSINESS</h1>
+        <p>Phone: 07067079028</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="shop">
+        <h2>Available Products</h2>
+        <div class="product-grid">
+            <div class="product" data-name="Textile" data-price="10000">
+                <h3>Textile</h3>
+                <p>₦20,000</p>
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="qty" />
+                <button class="add-btn">Add to Order</button>
+            </div>
+
+            <div class="product" data-name="Caps" data-price="3000">
+                <h3>Caps</h3>
+                <p>₦3,000</p>
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="qty" />
+                <button class="add-btn">Add to Order</button>
+            </div>
+
+            <div class="product" data-name="Shoes" data-price="15000">
+                <h3>Shoes</h3>
+                <p>₦15,000</p>
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="qty" />
+                <button class="add-btn">Add to Order</button>
+            </div>
+
+            <div class="product" data-name="Jewellery" data-price="12000">
+                <h3>Jewellery</h3>
+                <p>₦12,000</p>
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="qty" />
+                <button class="add-btn">Add to Order</button>
+            </div>
+
+            <div class="product" data-name="Boxes" data-price="5000">
+                <h3>Boxes</h3>
+                <p>₦5,000</p>
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="qty" />
+                <button class="add-btn">Add to Order</button>
+            </div>
+
+            <div class="product" data-name="Bags" data-price="8000">
+                <h3>Bags</h3>
+                <p>₦8,000</p>
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="qty" />
+                <button class="add-btn">Add to Order</button>
+            </div>
+
+            <div class="product" data-name="Mattress" data-price="35000">
+                <h3>Mattress</h3>
+                <p>₦35,000</p>
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="qty" />
+                <button class="add-btn">Add to Order</button>
+            </div>
+        </div>
+
+        <button id="orderNow">Order Now</button>
+
+        <section id="receipt" class="hidden">
+            <h2>Order Receipt</h2>
+            <div id="receipt-details"></div>
+            <h3 id="totalAmount"></h3>
+        </section>
+    </section>
+
+    <footer>
+        <p>© 2026 MAMAN AMMEEY BUSINESS. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
